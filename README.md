@@ -9,7 +9,7 @@
 <div align="center">
   <p>
     <img src="https://komarev.com/ghpvc/?username=aam-tanzania&label=Profile%20views&color=417D94&style=for-the-badge" alt="aam-tanzania views" />
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-blue?style=for-the-badge&logo=github" alt="Open to Work" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-blue?style=for-the-badge&logo=github" alt="Open to Collaborate" />
   </p>
 </div>
 
